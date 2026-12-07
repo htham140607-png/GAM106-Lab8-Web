@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  --ground: #131815;
+  --panel: #1c2420;
+  --line: #3a493f;
+  --text: #f3efe4;
+  --muted: #becbc0;
+  --gold: #e9bf77;
+  --gold-hover: #f6d69d;
+  --ink: #271e12;
+  --dark-overlay: #101713;
+  --danger: #ffaaa1;
+  --success: #a7e5b0;
+  --neutral: #d0d6ce;
+  --body-font: var(--font-barlow), Arial, sans-serif;
+  --display-font: var(--font-barlow-condensed), var(--body-font);
+  --small: 0.5rem;
+  --space: 1rem;
+  --medium: 1.5rem;
+  --large: 2rem;
+  --section: clamp(3rem, 6vw, 6rem);
+  --shell: 72rem;
+  --radius: 0.45rem;
+}
